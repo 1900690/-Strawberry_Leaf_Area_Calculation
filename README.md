@@ -1,2 +1,2 @@
-# -Strawberry_Leaf_Area_Calculation
+# Strawberry_Leaf_Area_Calculation
 huggingface用画像置き場
